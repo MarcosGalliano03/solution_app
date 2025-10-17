@@ -1,0 +1,125 @@
+# ======================================
+# 📦 Node.js + React Base .gitignore
+# ======================================
+
+# --- Node general ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# --- Build outputs ---
+dist/
+build/
+.next/
+out/
+coverage/
+.temp/
+.tmp/
+.cache/
+.cache-loader/
+
+# --- Environment variables ---
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Logs & diagnostics ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# --- Editor / IDE files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+*.DS_Store
+Thumbs.db
+
+# --- OS generated files ---
+.DS_Store
+Desktop.ini
+ehthumbs.db
+Icon?
+
+# --- Testing ---
+coverage/
+jest-cache/
+jest-html-reporters-*
+*.lcov
+
+# --- Temporary / runtime files ---
+*.tgz
+*.zip
+*.tar
+*.tar.gz
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# --- Local dev tools ---
+/.envrc
+/.direnv/
+.vercel/
+.netlify/
+firebase-debug.log
+firebase-debug.*
+functions/lib/
+functions/node_modules/
+
+# --- Build tools / bundlers ---
+webpack-stats.json
+.storybook-out/
+styleguide/
+storybook-static/
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Misc ---
+# Mac & Windows file system junk
+ehthumbs.db
+Thumbs.db
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# --- Optional: ignore uploads, secrets, or private data ---
+uploads/
+secrets/
+private/
+data/
+tmp/
+
+# --- Optional: ignore frontend build artifacts ---
+/public/static/
+/public/assets/
+
+# --- Optional: Docker ---
+docker-compose.override.yml
+.docker/
+Dockerfile.dev
+
+# --- Optional: VS Code local settings ---
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json

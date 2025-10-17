@@ -1,0 +1,171 @@
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+* {
+  font-family: "Lexend Deca", sans-serif;
+}
+
+.divAppContainer {
+  /*   background-image: url("./assets/solutions_logo.jpg");
+  background-position: center;
+  background-size: auto;
+  background-repeat: no-repeat; */
+  display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+}
+
+body {
+  margin: 0;
+  background-color: #101010;
+  color: white;
+}
+
+/* INFO DE PEDIDOS */
+.divContenedorInfo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.divContenedorInfo input {
+  height: 30px;
+}
+
+/* INPUTS */
+.costoProd {
+  position: relative;
+}
+
+.costoProd input {
+  position: relative;
+  z-index: 1;
+}
+
+.costoProd::before {
+  position: absolute;
+  bottom: 90%;
+  left: 0%;
+  transform: translateY(-50%);
+  content: "Costo Producto";
+  color: rgba(255, 255, 255, 0.712);
+  z-index: 2;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+.comisionMP {
+  position: relative;
+}
+
+.comisionMP input {
+  position: relative;
+  z-index: 1;
+}
+
+.comisionMP::before {
+  position: absolute;
+  bottom: 90%;
+  left: 0%;
+  transform: translateY(-50%);
+  content: "%MP";
+  color: rgba(255, 255, 255, 0.712);
+  z-index: 2;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+.costoPublicidad{
+  position: relative;
+}
+
+.costoPublicidad input{
+  position: relative;
+  z-index: 1;
+}
+
+.costoPublicidad::before{
+    position: absolute;
+  bottom: 90%;
+  left: 0%;
+  transform: translateY(-50%);
+  content: "Costo Publicidad";
+  color: rgba(255, 255, 255, 0.712);
+  z-index: 2;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+/* LOGO  */
+.logoAndName {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoAndName img {
+  width: 8%;
+}
+
+
+/* RESUMEN */
+
+.resumen {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.resumen h4{
+  border: 1px solid white;
+  padding: 4px 10px;
+}
+
+/* TABLA  */
+
+table {
+  border: 1px solid white;
+  cursor: default;
+}
+
+table tr:hover {
+  background-color: #303030;
+}
