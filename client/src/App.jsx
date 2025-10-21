@@ -284,6 +284,7 @@ function App() {
         </div>
 
         <div className="resumen">
+          <h4>Facturacion: ${arNumber(totalBrutoPeriodo) || 0}</h4>
           <h4>Cantidad: {data?.totalOrders || 0}</h4>
           <h4>Subtotal: $ {arNumber(subtotalTotal)}</h4>
           <h4>Perfumes totales: {arNumber(totales.perfumes)}</h4>
