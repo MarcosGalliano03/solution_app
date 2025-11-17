@@ -93,8 +93,8 @@ function getCommissionPctForOrder(order, mpDefaultPct = 8.8) {
 
     if (method === "wire_transfer") return 1.2; // transferencia / depósito
     if (method === "credit_card") {
-      if (installments > 1) return 14.17; // tarjeta CON cuotas (1-3 => igual %)
-      return 5.2; // tarjeta SIN cuotas
+      if (installments > 1) return 13.04; // tarjeta CON cuotas (1-3 => igual %)
+      return 5.06; // tarjeta SIN cuotas
     }
     return 0;
   }
